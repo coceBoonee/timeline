@@ -1,1 +1,4 @@
-theme: jekyll-theme-slate
+theme: jekyll-theme-cayman
+title: "Felix Hill"
+description: "A personal website"
+show_downloads: false
